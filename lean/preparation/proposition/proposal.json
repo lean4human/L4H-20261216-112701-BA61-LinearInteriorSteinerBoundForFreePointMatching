@@ -1,0 +1,96 @@
+{
+  "clauses": [
+    {
+      "excerpt": "Without a fixed bijection",
+      "id": "free",
+      "lean_fragment": "(f : Fin n ⊕ Fin k ≃ Fin n ⊕ Fin k)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "Steiner points",
+      "id": "added",
+      "lean_fragment": "ctGeneral (Sum.elim p a) ∧ ctGeneral (Sum.elim q b)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "at most a linear number",
+      "id": "cost",
+      "lean_fragment": "k ≤ C * n",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "compatible triangulations",
+      "id": "compatibility",
+      "lean_fragment": "ctCompatible (Sum.elim p a) (Sum.elim q b ∘ f)",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-eaaae72e2a8701432cd3451d782c7791b6d3ba40",
+  "reading": {
+    "en": {
+      "contribution": "The number of additional interior vertices is bounded uniformly in the size of the input.",
+      "credit": "The Open Problems Project credits Oswin Aichholzer, Franz Aurenhammer, Ferran Hurtado and Hannes Krasser with this result.",
+      "motivation": "Interior subdivisions can keep the boundary of the drawing intact.",
+      "statement": "For any two planar sets in general position of size $n$ with equal hull sizes, compatible triangulations exist after adding the same number $k$ of points to each set, with $k \\leq Cn$ for an absolute constant $C$. All new points lie strictly inside their respective original convex hulls and both augmented sets are in general position.",
+      "title": "Linear interior Steiner bound for free point matching"
+    },
+    "zh": {
+      "contribution": "新增内部点数有关于输入规模的统一线性上界。",
+      "credit": "开放问题项目将这项结果归于 Oswin Aichholzer、Franz Aurenhammer、Ferran Hurtado 和 Hannes Krasser。",
+      "motivation": "在内部细分能够保持图形原有边界。",
+      "statement": "两组一般位置的平面点集各有 $n$ 个点且凸包顶点数相同。每组各加 $k$ 个点即可实现兼容剖分，其中 $k \\leq Cn$，$C$ 为绝对常数。所有新增点均严格位于各自的原凸包内部，且两组扩充点集均处于一般位置。",
+      "title": "自由匹配时内部新增点数的线性界"
+    }
+  },
+  "repository": "lean4human/L4H-20261216-112701-BA61-LinearInteriorSteinerBoundForFreePointMatching",
+  "review_scope": {
+    "boundary_cases": "The number of added points can be zero. Each drawing counts its own added vertices.",
+    "correspondence": {
+      "conclusion": "For any two planar sets in general position of size $n$ with equal hull sizes, compatible triangulations exist after adding the same number $k$ of points to each set, with $k \\leq Cn$ for an absolute constant $C$. All new points lie strictly inside their respective original convex hulls and both augmented sets are in general position.",
+      "correspondence": "The two summands name old and new vertices. The bijection can mix the summands. Its relabelled second embedding shares the first mesh's faces. The added points are interior because none lies on the boundary of the augmented hull. With no added extreme points the original hull remains unchanged.",
+      "definitions": "A mesh covers its region exactly with nondegenerate closed triangles. All labels occur. Triangles intersect exactly in the convex hull of their shared labels. A common family of triples therefore identifies every face. A supporting linear functional detects hull boundary points.",
+      "hypotheses": "Both original sets and both augmented sets are in general position. Each original set has at least three points. The new points are distinct and strictly inside the original hull. The bijection may match original points to added points.",
+      "reviewer": "site-review-jqS85RS8tCVrlbFFfV_l3CvnUfFqzbPCE89jcEV4ASw",
+      "scope": "The augmented sets must meet Bui's general-position convention. Theorem 3.1 gives a count at most the number of original interior points for every cyclic hull matching.",
+      "source_statement": "For any two planar sets in general position of size $n$ with equal hull sizes, compatible triangulations exist after adding the same number $k$ of points to each set, with $k \\leq Cn$ for an absolute constant $C$. All new points lie strictly inside their respective original convex hulls and both augmented sets are in general position."
+    },
+    "dependencies": "Mathlib convex hulls and cardinality supply the geometric model. Aichholzer and coauthors prove the construction, and Bui gives its vertex-matching convention before Theorem 3.1.",
+    "domains": "Two finite sets in the real plane, indexed by the same finite type. The hull is two dimensional.",
+    "nonvacuity": "Two triangular inputs already have a common mesh with zero extra points.",
+    "preparer": "site-publication-eaaae72e2a8701432cd3451d782c7791b6d3ba40",
+    "reviewer": "site-review-jqS85RS8tCVrlbFFfV_l3CvnUfFqzbPCE89jcEV4ASw",
+    "source_sha256": "c1215cc7db6f12a9a1f27fd8687414d12b93df792890975d975829e8a944137e",
+    "target_digest": "175190822c515479a365cde37b3ceae667989c4c2cdb1db8ea95ac7076d291c9"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Oswin Aichholzer",
+      "Franz Aurenhammer",
+      "Ferran Hurtado",
+      "Hannes Krasser"
+    ],
+    "locator": "Problem 38, Partial and Related Results, linear Steiner bound",
+    "path": "README.md",
+    "prior_credit": "The Open Problems Project credits Oswin Aichholzer, Franz Aurenhammer, Ferran Hurtado and Hannes Krasser with this result.",
+    "revision": "eaaae72e2a8701432cd3451d782c7791b6d3ba40",
+    "sha256": "c1215cc7db6f12a9a1f27fd8687414d12b93df792890975d975829e8a944137e"
+  },
+  "source_digest": "c1215cc7db6f12a9a1f27fd8687414d12b93df792890975d975829e8a944137e",
+  "sources": {
+    "README.md": {
+      "sha256": "c1215cc7db6f12a9a1f27fd8687414d12b93df792890975d975829e8a944137e"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Basic.Real.Basic\nimport Mathlib.Analysis.Convex.Hull\nimport Mathlib.Data.Set.Card\n\nabbrev CTPoint := ℝ × ℝ\n\ndef ctDet (a b c : CTPoint) : ℝ :=\n  (b.1 - a.1) * (c.2 - a.2) - (b.2 - a.2) * (c.1 - a.1)\n\ndef ctArea {I : Type} (p : I → CTPoint) (S : Set I) : Set CTPoint :=\n  convexHull ℝ (p '' S)\n\ndef ctMesh {I : Type} (p : I → CTPoint) (R : Set CTPoint) (T : Set (Set I)) : Prop :=\n  Function.Injective p ∧\n  (∀ S ∈ T, ∃ a b c, S = {a,b,c} ∧ ctDet (p a) (p b) (p c) ≠ 0) ∧\n  (∀ i, ∃ S ∈ T, i ∈ S) ∧\n  (∀ x, x ∈ R ↔ ∃ S ∈ T, x ∈ ctArea p S) ∧\n  ∀ S ∈ T, ∀ U ∈ T, ctArea p S ∩ ctArea p U = ctArea p (S ∩ U)\n\ndef ctGeneral {I : Type} (p : I → CTPoint) : Prop :=\n  Function.Injective p ∧\n  ∀ i j k, i ≠ j → j ≠ k → k ≠ i → ctDet (p i) (p j) (p k) ≠ 0\n\ndef ctBoundary {I : Type} (p : I → CTPoint) : Set I :=\n  {i | ∃ u v : ℝ, (u ≠ 0 ∨ v ≠ 0) ∧\n    ∀ j, u * (p j).1 + v * (p j).2 ≤ u * (p i).1 + v * (p i).2}\n\ndef ctCompatible {I : Type} (p q : I → CTPoint) : Prop :=\n  ∃ T, ctMesh p (convexHull ℝ (Set.range p)) T ∧\n    ctMesh q (convexHull ℝ (Set.range q)) T\n\ndef wishpool_target_prop : Prop :=\n  ∃ C : ℕ, ∀ (n : ℕ) (p q : Fin n → CTPoint), 3 ≤ n →\n    ctGeneral p → ctGeneral q →\n    (ctBoundary p).ncard = (ctBoundary q).ncard →\n    ∃ (k : ℕ) (a b : Fin k → CTPoint) (f : Fin n ⊕ Fin k ≃ Fin n ⊕ Fin k),\n      k ≤ C * n ∧ (∀ i, Sum.inr i ∉ ctBoundary (Sum.elim p a) ∧\n        Sum.inr i ∉ ctBoundary (Sum.elim q b)) ∧\n      ctGeneral (Sum.elim p a) ∧ ctGeneral (Sum.elim q b) ∧\n      ctCompatible (Sum.elim p a) (Sum.elim q b ∘ f)",
+    "state": "preparing",
+    "target_digest": "175190822c515479a365cde37b3ceae667989c4c2cdb1db8ea95ac7076d291c9"
+  },
+  "target_id": "proposition"
+}
