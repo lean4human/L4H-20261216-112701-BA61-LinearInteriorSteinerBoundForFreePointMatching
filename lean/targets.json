@@ -12,21 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "175190822c515479a365cde37b3ceae667989c4c2cdb1db8ea95ac7076d291c9",
-      "source": {
-        "revision": "eaaae72e2a8701432cd3451d782c7791b6d3ba40",
-        "path": "README.md",
-        "sha256": "c1215cc7db6f12a9a1f27fd8687414d12b93df792890975d975829e8a944137e",
-        "authors": [
-          "Oswin Aichholzer",
-          "Franz Aurenhammer",
-          "Ferran Hurtado",
-          "Hannes Krasser"
-        ],
-        "locator": "Problem 38, Partial and Related Results, linear Steiner bound",
-        "prior_credit": "The Open Problems Project credits Oswin Aichholzer, Franz Aurenhammer, Ferran Hurtado and Hannes Krasser with this result."
-      },
       "reading": {
         "en": {
           "statement": "For any two planar sets in general position of size $n$ with equal hull sizes, compatible triangulations exist after adding the same number $k$ of points to each set, with $k \\leq Cn$ for an absolute constant $C$. All new points lie strictly inside their respective original convex hulls and both augmented sets are in general position.",
@@ -38,7 +23,46 @@
           "title": "自由匹配时内部新增点数的线性界",
           "value": "新增内部点数有关于输入规模的统一线性上界。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The number of added points can be zero. Each drawing counts its own added vertices.",
+        "correspondence": {
+          "conclusion": "For any two planar sets in general position of size $n$ with equal hull sizes, compatible triangulations exist after adding the same number $k$ of points to each set, with $k \\leq Cn$ for an absolute constant $C$. All new points lie strictly inside their respective original convex hulls and both augmented sets are in general position.",
+          "correspondence": "The two summands name old and new vertices. The bijection can mix the summands. Its relabelled second embedding shares the first mesh's faces. The added points are interior because none lies on the boundary of the augmented hull. With no added extreme points the original hull remains unchanged.",
+          "definitions": "A mesh covers its region exactly with nondegenerate closed triangles. All labels occur. Triangles intersect exactly in the convex hull of their shared labels. A common family of triples therefore identifies every face. A supporting linear functional detects hull boundary points.",
+          "hypotheses": "Both original sets and both augmented sets are in general position. Each original set has at least three points. The new points are distinct and strictly inside the original hull. The bijection may match original points to added points.",
+          "reviewer": "site-review-jqS85RS8tCVrlbFFfV_l3CvnUfFqzbPCE89jcEV4ASw",
+          "scope": "The augmented sets must meet Bui's general-position convention. Theorem 3.1 gives a count at most the number of original interior points for every cyclic hull matching.",
+          "source_statement": "For any two planar sets in general position of size $n$ with equal hull sizes, compatible triangulations exist after adding the same number $k$ of points to each set, with $k \\leq Cn$ for an absolute constant $C$. All new points lie strictly inside their respective original convex hulls and both augmented sets are in general position."
+        },
+        "dependencies": "Mathlib convex hulls and cardinality supply the geometric model. Aichholzer and coauthors prove the construction, and Bui gives its vertex-matching convention before Theorem 3.1.",
+        "domains": "Two finite sets in the real plane, indexed by the same finite type. The hull is two dimensional.",
+        "evidence": {
+          "audit_sha256": "0d7897aee2a8eb6389318c7c9e12695d5a4ee8be35393ae8c9c56b6fdc5b92bd",
+          "owner_pull_request": 1,
+          "proposal_sha256": "c355175a7e6d1aac8e516be99e0ec8b3ebec1c3e4567303bc7153cfa65f1e8b7"
+        },
+        "nonvacuity": "Two triangular inputs already have a common mesh with zero extra points.",
+        "preparer": "site-publication-eaaae72e2a8701432cd3451d782c7791b6d3ba40",
+        "reviewer": "site-review-jqS85RS8tCVrlbFFfV_l3CvnUfFqzbPCE89jcEV4ASw",
+        "source_sha256": "c1215cc7db6f12a9a1f27fd8687414d12b93df792890975d975829e8a944137e",
+        "target_digest": "175190822c515479a365cde37b3ceae667989c4c2cdb1db8ea95ac7076d291c9"
+      },
+      "source": {
+        "authors": [
+          "Oswin Aichholzer",
+          "Franz Aurenhammer",
+          "Ferran Hurtado",
+          "Hannes Krasser"
+        ],
+        "locator": "Problem 38, Partial and Related Results, linear Steiner bound",
+        "path": "README.md",
+        "prior_credit": "The Open Problems Project credits Oswin Aichholzer, Franz Aurenhammer, Ferran Hurtado and Hannes Krasser with this result.",
+        "revision": "eaaae72e2a8701432cd3451d782c7791b6d3ba40",
+        "sha256": "c1215cc7db6f12a9a1f27fd8687414d12b93df792890975d975829e8a944137e"
+      },
+      "state": "ready",
+      "target_digest": "175190822c515479a365cde37b3ceae667989c4c2cdb1db8ea95ac7076d291c9"
     }
   }
 }
