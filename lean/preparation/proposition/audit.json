@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "For two convex sets no extra interior vertices are required.",
+      "clause": "free",
+      "conclusion": "If every added point misses the augmented boundary, all extreme vertices are original and hence the hull has not changed. This makes the new points strictly interior.",
+      "definitions": "The permutation may mix old and new labels on the augmented sets.",
+      "dependencies": "The common labeled triangles cover each region and intersections equal the hulls of the shared labels.",
+      "hypotheses": "Both original and augmented configurations are injective with no three collinear. All added labels are interior.",
+      "nonvacuity": "A convex polygon with all labels on its boundary admits a triangulation by a fan from one corner.",
+      "quantifiers": "The linear coefficient is fixed before either point configuration is given.",
+      "scope_and_credit": "Bui Theorem 3.1 grants the stronger fixed cyclic hull correspondence and bounds additions by the original interior count.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "For two convex sets no extra interior vertices are required.",
+      "clause": "added",
+      "conclusion": "If every added point misses the augmented boundary, all extreme vertices are original and hence the hull has not changed. This makes the new points strictly interior.",
+      "definitions": "The general position test covers the disjoint union of labels. Excluding new boundary labels fixes the original hull.",
+      "dependencies": "The common labeled triangles cover each region and intersections equal the hulls of the shared labels.",
+      "hypotheses": "Both original and augmented configurations are injective with no three collinear. All added labels are interior.",
+      "nonvacuity": "A convex polygon with all labels on its boundary admits a triangulation by a fan from one corner.",
+      "quantifiers": "The linear coefficient is fixed before either point configuration is given.",
+      "scope_and_credit": "Bui Theorem 3.1 grants the stronger fixed cyclic hull correspondence and bounds additions by the original interior count.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "For two convex sets no extra interior vertices are required.",
+      "clause": "cost",
+      "conclusion": "If every added point misses the augmented boundary, all extreme vertices are original and hence the hull has not changed. This makes the new points strictly interior.",
+      "definitions": "An absolute coefficient times the original size controls the common number of new labels.",
+      "dependencies": "The common labeled triangles cover each region and intersections equal the hulls of the shared labels.",
+      "hypotheses": "Both original and augmented configurations are injective with no three collinear. All added labels are interior.",
+      "nonvacuity": "A convex polygon with all labels on its boundary admits a triangulation by a fan from one corner.",
+      "quantifiers": "The linear coefficient is fixed before either point configuration is given.",
+      "scope_and_credit": "Bui Theorem 3.1 grants the stronger fixed cyclic hull correspondence and bounds additions by the original interior count.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "For two convex sets no extra interior vertices are required.",
+      "clause": "compatibility",
+      "conclusion": "If every added point misses the augmented boundary, all extreme vertices are original and hence the hull has not changed. This makes the new points strictly interior.",
+      "definitions": "The two augmented point maps must each realize exactly the same indexed triangular faces.",
+      "dependencies": "The common labeled triangles cover each region and intersections equal the hulls of the shared labels.",
+      "hypotheses": "Both original and augmented configurations are injective with no three collinear. All added labels are interior.",
+      "nonvacuity": "A convex polygon with all labels on its boundary admits a triangulation by a fan from one corner.",
+      "quantifiers": "The linear coefficient is fixed before either point configuration is given.",
+      "scope_and_credit": "Bui Theorem 3.1 grants the stronger fixed cyclic hull correspondence and bounds additions by the original interior count.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "c355175a7e6d1aac8e516be99e0ec8b3ebec1c3e4567303bc7153cfa65f1e8b7",
+  "repository": "lean4human/L4H-20261216-112701-BA61-LinearInteriorSteinerBoundForFreePointMatching",
+  "reviewer_operation": "site-review-jqS85RS8tCVrlbFFfV_l3CvnUfFqzbPCE89jcEV4ASw",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Bui Theorem 3.1 allows at most the original interior count, which is at most the total size. If every added point misses the augmented boundary, all extreme vertices are original and hence the hull has not changed. This makes the new points strictly interior. Section three of Bui explicitly requires general position after augmentation and permits mixing original and added labels.",
+  "source_digest": "c1215cc7db6f12a9a1f27fd8687414d12b93df792890975d975829e8a944137e",
+  "target_id": "proposition"
+}
