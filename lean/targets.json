@@ -9,5 +9,36 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-112701-BA61-LinearInteriorSteinerBoundForFreePointMatching",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "175190822c515479a365cde37b3ceae667989c4c2cdb1db8ea95ac7076d291c9",
+      "source": {
+        "revision": "eaaae72e2a8701432cd3451d782c7791b6d3ba40",
+        "path": "README.md",
+        "sha256": "c1215cc7db6f12a9a1f27fd8687414d12b93df792890975d975829e8a944137e",
+        "authors": [
+          "Oswin Aichholzer",
+          "Franz Aurenhammer",
+          "Ferran Hurtado",
+          "Hannes Krasser"
+        ],
+        "locator": "Problem 38, Partial and Related Results, linear Steiner bound",
+        "prior_credit": "The Open Problems Project credits Oswin Aichholzer, Franz Aurenhammer, Ferran Hurtado and Hannes Krasser with this result."
+      },
+      "reading": {
+        "en": {
+          "statement": "For any two planar sets in general position of size $n$ with equal hull sizes, compatible triangulations exist after adding the same number $k$ of points to each set, with $k \\leq Cn$ for an absolute constant $C$. All new points lie strictly inside their respective original convex hulls and both augmented sets are in general position.",
+          "title": "Linear interior Steiner bound for free point matching",
+          "value": "The number of additional interior vertices is bounded uniformly in the size of the input."
+        },
+        "zh": {
+          "statement": "两组一般位置的平面点集各有 $n$ 个点且凸包顶点数相同。每组各加 $k$ 个点即可实现兼容剖分，其中 $k \\leq Cn$，$C$ 为绝对常数。所有新增点均严格位于各自的原凸包内部，且两组扩充点集均处于一般位置。",
+          "title": "自由匹配时内部新增点数的线性界",
+          "value": "新增内部点数有关于输入规模的统一线性上界。"
+        }
+      }
+    }
+  }
 }
